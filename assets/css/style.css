@@ -1,0 +1,175 @@
+@font-face {
+    font-family: 'Amoria';
+    src: url("../font/AMORIA.otf") format('opentype');
+}
+
+body{
+    background-image: linear-gradient(to bottom, #6767FF, #2a3779);
+    height: 100%;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+.container{
+    margin-top: 260px;
+    /* background-color: #2a3779; */
+}
+
+.top-bar{
+    background-color: white;
+    height: 20px;
+    margin: 0 auto;
+    
+}
+
+.b{
+    font-family: 'Amoria', Times, serif;
+    padding: 50px 0 0 0px;
+    text-align: center;
+    margin: 0 auto;
+    box-sizing: border-box;
+    background-color: rgba(255, 0, 0, 0);
+}
+
+#text-1{
+    font-size: 51px;
+    color: white;
+}
+
+#text-2{
+    font-size: 25px;
+    color: white;
+}
+
+#text-2 b{
+    color: #e2e2ff;
+}
+
+#underline{
+    text-decoration: underline;
+    color: white;
+    font-size: 25px
+}
+
+hr{
+    background-color: white;
+    color: white;
+    height: 2px;    
+}
+
+.c{
+    background-color: rgba(255, 0, 0, 0);
+    margin: 0 auto;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Amoria','Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+.c-1{
+    padding-top:325px;
+}
+
+.d{
+    background-color: rgba(255, 0, 0, 0);
+    margin: 0 auto;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Amoria','Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+.d-1{
+    padding-top: 300px;
+}
+
+.e{
+    margin: 0 auto;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Amoria','Times New Roman', Times, serif;
+    box-sizing: border-box; 
+
+}
+
+.e-1{
+    padding-top: 300px;
+}
+
+.f{
+    background-color: white;    
+    height: 400px;
+    width: 500px;
+    margin: 0 auto;
+    box-shadow: 20px 20px 0 black;
+    border: 1px solid black;
+    color: black;
+    text-align: center;
+    transition: all 0.4s ease;
+    padding-top: 160px;
+}
+
+.f:hover{
+    background-color: rgba(255, 255, 255, 0.507);    
+    height: 420px;
+    width: 520px;
+    font-size: 30px;
+}
+
+.e-1{
+    padding-top: 300px;
+}
+
+.g{
+    background-color: white;    
+    height: 470px;
+    margin: 0 auto;
+    box-shadow: 20px 20px 0 black;
+    border: 1px solid black;
+    color: black;
+    text-align: center;
+    box-sizing: border-box;  
+}
+
+.text-g{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    padding-top: 30px;
+    color: rgb(31, 31, 31);
+}
+
+#email {
+    width: 700px;
+    height: 280px;
+    display: block;
+    margin: 0 auto;
+    background-color: rgb(245, 243, 255);
+    border: 1px solid rgba(0, 0, 0, 0.219);
+    box-shadow: 10px 10px 0 black;
+    border: 1px solid black;
+    transition: all 0.4s ease;
+    text-align: center;
+}
+
+#email:hover {
+    width: 730px;
+    height: 300px;
+    display: block;
+    margin: 0 auto;
+    background-color: rgb(245, 243, 255);
+    border: 1px solid rgba(0, 0, 0, 0.219);
+    box-shadow: 10px 10px 0 black;
+    border: 1px solid black;
+}
+
+
+#email::placeholder{
+    text-align: center;
+}
+
+.acaba{
+    padding-top: 50px;
+}

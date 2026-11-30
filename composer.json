@@ -1,0 +1,9 @@
+{
+    "name": "admin/portfolio",
+    "autoload": {
+        "psr-4": {
+            "Admin\\Portfolio\\": "src/"
+        }
+    },
+    "require": {}
+}
