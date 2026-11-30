@@ -7,6 +7,10 @@ namespace Composer\Autoload;
 class ComposerStaticInit3b600143bf502177d35f71f95ebb047f
 {
     public static $prefixLengthsPsr4 = array (
+        'P' =>
+        array (
+            'PHPMailer\\PHPMailer\\' => 20,
+        ),
         'A' =>
         array (
             'Admin\\Portfolio\\' => 16,
@@ -14,6 +18,10 @@ class ComposerStaticInit3b600143bf502177d35f71f95ebb047f
     );
 
     public static $prefixDirsPsr4 = array (
+        'PHPMailer\\PHPMailer\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/phpmailer/phpmailer/src',
+        ),
         'Admin\\Portfolio\\' =>
         array (
             0 => __DIR__ . '/../..' . '/src',
