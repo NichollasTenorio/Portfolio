@@ -174,12 +174,8 @@ hr{
     padding-top: 50px;
 }
 
-
-/* ==========================================================
-   PAINEL ADMIN (Bootstrap 6, sem JavaScript)
-   ========================================================== */
 :root {
-  --grad-a: #6767FF; --grad-b: #2a3779;               /* mesmo degradê do portfólio */
+  --grad-a: #6767FF; --grad-b: #2a3779;             
   --grad: linear-gradient(100deg, var(--grad-a) 0%, var(--grad-b) 100%);
   --font-painel: 'Poppins', sans-serif;
 }
@@ -188,17 +184,14 @@ body { min-height: 100vh; color: #fff; }
 .app h1, .app h5, .app .stat { font-weight: 600; }
 .app .nav-link { font-weight: 500; }
 
-/* Troca de telas só com CSS: o link da sidebar (#id) mostra a seção :target */
 .view { display: none; scroll-margin-top: 5rem; }
 .view:target { display: block; }
-.app:not(:has(.view:target)) #inicio { display: block; }   /* tela padrão */
+.app:not(:has(.view:target)) #inicio { display: block; } 
 
-/* Sidebar: container branco + degradê nos destaques */
 .side { width: 250px; flex-shrink: 0; background: #fff; color: #1b1f3b; border-radius: 1.5rem; padding: 1.5rem 1rem; box-shadow: 0 10px 40px rgba(10,15,60,.35); }
 .side .nav-link { color: #6b6f8f; font-size: .85rem; border-radius: .75rem; text-align: left; background: transparent; }
 .side .nav-link:hover { background: #f4f5ff; color: #1b1f3b; }
 
-/* Item ativo da sidebar (segue a tela aberta) */
 .app:not(:has(.view:target)) .side a[href="#inicio"],
 .app:has(#inicio:target) .side a[href="#inicio"],
 .app:has(#novo-projeto:target) .side a[href="#novo-projeto"],
@@ -213,7 +206,7 @@ body { min-height: 100vh; color: #fff; }
 .app:has(#editar-projeto:target) .side a[href="#projetos"] span,
 .app:has(#sobre:target) .side a[href="#sobre"] span { background: var(--grad); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; padding-bottom: .1em; }
 
-/* Container branco principal */
+
 .conteudo { min-width: 0; }
 .painel { background: #fff; color: #1b1f3b; border-radius: 1.5rem; padding: 2rem; box-shadow: 0 10px 40px rgba(10,15,60,.35); }
 .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; padding-bottom: .1em; }
@@ -228,7 +221,7 @@ body { min-height: 100vh; color: #fff; }
 .btn-edit { background: transparent; border: 1px solid var(--grad-a); color: var(--grad-b); }
 .btn-edit:hover { background: var(--grad-a); color: #fff; }
 
-/* Compatibilidade Bootstrap 6 (camadas + light-dark()): força o tema claro nos containers brancos */
+
 .side, .painel { color-scheme: light; }
 .painel .form-control { background: #fff; color: #1b1f3b; border: 1px solid #d5d8f5; }
 .painel .form-control:focus { border-color: var(--grad-a); }
